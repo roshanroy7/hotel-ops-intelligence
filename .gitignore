@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+ENV/
+env/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data outputs
+data/processed/
+data/sample/
+*.parquet
+*.csv
+*.xlsx
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
