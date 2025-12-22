@@ -41,3 +41,8 @@ This project is for hotel operations and revenue teams, including a hotel genera
 1. When to adjust prices or launch targeted promotions to fill low demand dates.
 2. How to allocate inventory across channels to improve net revenue.
 3. When to adjust staffing and shift planning based on forecasted arrivals and operational load.
+
+## Project Progress
+
+- Notebook 01: Data ingestion and quality profiling
+- Notebook 02: Cancellation risk segmentation and business rules
